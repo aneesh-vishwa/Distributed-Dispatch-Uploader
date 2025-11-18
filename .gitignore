@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules
+/server/node_modules
+/npm-debug.log
+/package-lock.json # Depends on preference, often committed
+
+# Build/Dist
+/dist
+/build
+/coverage
+
+# Environment
+.env
+.env.local
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+
+*.log
